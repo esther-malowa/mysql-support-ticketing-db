@@ -8,14 +8,14 @@ The database tracks support tickets raised by customers and assigned to support 
 
 ## Structure
 
-- **Agents** — support staff handling tickets
-- **Customers** — customers raising issues
-- **Tickets** — individual support tickets, linking a customer to an agent, with status and timestamps
+- **Agents** - support staff handling tickets
+- **Customers** - customers raising issues
+- **Tickets** - individual support tickets, linking a customer to an agent, with status and timestamps
 
 ## Files
 
-- `schema.sql` — database and table creation, with sample data
-- `queries.sql` — practice queries covering:
+- `schema.sql` - database and table creation, with sample data
+- `queries.sql` - practice queries covering:
   - Filtering (`WHERE`, `LIKE`)
   - Sorting and limiting results (`ORDER BY`, `LIMIT`)
   - Joins (`INNER JOIN`, `LEFT JOIN`)
